@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Application</title>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body>
+    <header>
+        <div class="container">
+            <div class="user_head">
+              <h1>Hello,<span id="getUserName"></span> </h1>
+              <button onclick="signout()">Sign Out</button>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="sec1">
+            
+                <div class="todo-header">
+                    <h2>Todo List</h2>
+                    <button onclick="addTodo()">Add Todo</button>
+                </div>
+                <div class="todo-input">
+                    <input placeholder="Enter Todo..." id="todoInput" type="text" />
+                </div>
+                <div id="deleteAllBtn" class="todo-misc">
+                    <button onclick="deleteAll()">Delete All</button>
+                </div>
+                <div class="todo-list">
+                    <ul id="list"></ul>
+                </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+    <script>
+      home()
+    </script>
+    <script>
+      var asd = localStorage.getItem("userData");
+      var convert = JSON.parse(asd)
+      // console.log(convert)
+      var get_user_id = convert && convert.user_id;
+      if(get_user_id === '' || get_user_id === null || get_user_id === undefined){
+        Swal.fire({
+                title:'Alert',
+                text: "You are not Loggedin",
+                icon: "error",
+                showConfirmButton: false
+            });
+        setTimeout(function(){
+          
+          window.location.href="login.html"
+        },1000)
+      }
+    </script>
+    
+  </body>
+</html>

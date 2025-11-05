@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login </title>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-container">
+    <header>
+        <div class="container">
+            <h1>To Do Application</h1>
+        </div>
+    </header>
+    <div class="form-sec">
+        <div class="container">
+            <div class="form-container">
+                <h2>Login Form</h2>
+                <div class="single-field">
+                    <input type="email" name="email" id="email" placeholder="Email">
+                </div>
+            
+                <div class="single-field">
+                    <input type="password" name="password" id="password" placeholder="Password">
+                </div>
+                <div class="submit-btn">
+                    <button onclick="login()">Sign In</button>
+                </div>
+                <p>if you dont have an account <a href="signup.html">Create Account</a> here</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <div id="loader" class="loader"></div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>

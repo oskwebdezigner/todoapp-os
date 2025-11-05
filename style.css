@@ -1,0 +1,230 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.container{
+    max-width:600px;
+    width:600px;
+    margin:auto;
+}
+a{
+    text-decoration: none;
+}
+header{
+    background-color: black;
+}
+header div{
+    padding:15px 0;
+}
+header h1{
+    margin:0;
+    color: #fff;
+    text-align: center;
+    font-size: 40px;
+}
+button{
+    cursor: pointer;
+}
+.loader{
+    display: none;
+    background-color: #00000060;
+    color:#fff;
+    width:max-content;
+    min-width:200px;
+    height:200px;
+    border-radius: 20px;
+}
+.sec1{
+    
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    min-height: calc(100vh - 80px);
+}
+.sec1 h2{
+    margin:0;
+    color:#fff;
+}
+.todo-header{
+    display: flex;
+    align-items: center;
+    background-color: #00000070;
+    border-radius: 50px;
+    padding: 20px 25px;
+    justify-content: space-between;
+    margin-top:50px;
+    width:calc(100% - 50px);
+}
+.todo-header button{
+    background-color: #00579D;
+    padding:10px 25px;
+    border-radius: 50px;
+    border: 0 none;
+    color:#fff;
+    font-size: 20px;
+}
+.todo-input{
+    background-color: #00579D;
+    border-radius: 50px;
+    padding:15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-top:35px;
+}
+.todo-input input{
+    height:50px;
+    border-radius: 50px;
+    border:0 none;
+    font-size: 16px;
+    color:#00579D;
+    padding-left:15px;
+}
+.todo-input input:focus{
+    outline:0;
+    border:0 none;
+}
+.todo-input input::placeholder{
+    font-size: 16px;
+    color:#00579D
+}
+.todo-misc{
+    display: none;
+    margin-top:35px;
+}
+.todo-misc button{
+    background-color: #ff0000;
+    border: 0 none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+.todo-list{}
+.todo-list ul{
+}
+
+.todo-list ul:empty{
+    background-color: transparent !important;
+}
+.auth-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+.form-sec{
+    margin-top:30px;
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    /* min-height: calc(100vh - 140px); */
+    margin-bottom:30px;
+    flex:1 1 auto;
+}
+.form-container{
+    width:100%;
+    background-color: #00579D;
+    padding:25px;
+    border-radius: 20px;
+    text-align: center;
+    
+}
+.form-container .single-field, .form-container .single-field input{
+    width:100%;
+    margin-bottom:20px;
+}
+.form-container h2{
+    color:#fff;
+}
+.form-container .single-field input{
+    height:45px;
+    border-radius: 50px;
+    border:0 none;
+    text-indent: 20px;
+    font-size: 16px;
+    /* padding-left: 20px; */
+}
+.form-container .submit-btn button{
+    background-color: #eeac1f;
+    border:0 none;
+    font-size: 20px;
+    padding:10px 25px;
+    border-radius: 20px;
+    color:#fff;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+.form-container .submit-btn button:before{
+    background-color: #ff0000;
+    position: absolute;
+    content: '';
+    top:0;
+    width:100%;
+    z-index: -1;
+    height:100%;
+    left:-100%;
+    transition: all .5s ease-in-out;
+}
+.form-container .submit-btn button:hover:before{
+    left:0;
+}
+.form-container > p{
+    color:#fff;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top:25px;
+}
+.form-container > p a{
+    color:#eeac1f;
+    font-weight: 700;
+}
+
+.user_head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.user_head button{
+    background-color: #00579D;
+    border-radius: 50px;
+    padding:10px 25px;
+    color:#fff;
+    font-size: 16px;
+    border:0 none;
+}
+
+@media screen and (max-width:600px){
+    .container{
+        max-width:100%;
+    }
+    .form-container{
+        width:calc(100% - 100px);
+        margin: auto;;
+    }
+    .sec1, .user_head{
+        width:calc(100% - 30px);
+        margin:auto;
+    }
+}
+@media screen and (max-width:480px){
+    header h1{
+        font-size:28px;
+    }
+}
+@media screen and (max-width:414px){
+    .user_head{
+        flex-direction: column;
+    }
+    .user_head button{
+        margin-top: 15px;;
+    }
+    .sec1 h2{
+        font-size:20px;
+    }
+}

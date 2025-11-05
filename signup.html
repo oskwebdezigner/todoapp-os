@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup </title>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-database.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>To Do Application</h1>
+        </div>
+    </header>
+    <div class="form-sec">
+        <div class="container">
+            <div class="form-container">
+                <h2>Registration Form</h2>
+                <div class="single-field">
+                    <input type="text" name="fullname" id="fullname" placeholder="Full Name">
+                </div>
+                <div class="single-field">
+                    <input type="email" name="email" id="email" placeholder="Email">
+                </div>
+                <div class="single-field">
+                    <input type="username" name="username" id="username" placeholder="Username">
+                </div>
+                <div class="single-field">
+                    <input type="password" name="password" id="password" placeholder="Password">
+                </div>
+                <div class="submit-btn">
+                    <button onclick="signup()">Create Account</button>
+                </div>
+                <p>if you already have an account <a href="login.html">Login</a> here</p>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="app.js"></script>
+</body>
+</html>
